@@ -1,0 +1,1 @@
+cd rss-puzzle && pnpm lint && npx validate-branch-name -r "^(rss-puzzle|main|develop)$|^(feat|fix)/RSS-PZ-[0-9]+_.+$"

@@ -1,0 +1,6 @@
+{
+  "validate-branch-name": {
+    "pattern": "^(rss-puzzle|main|develop)$|^(feat|fix)/RSS-PZ-[0-9]+_.+$",
+    "errorMsg": "Branch name doesn not follow the pattern"
+  }
+}
